@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I am Olga 👋
 
-<!--
-**Olga-D-2023/Olga-D-2023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | QA Engineer
 
-Here are some ideas to get you started:
+## 📊 Data Analytics Projects
+| Project | Tools | Status |
+|---|---|---|
+| Superstore Sales Dashboard | Excel | 🔄 In Progress |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 QA Projects
+| Project | Tools | Status |
+|---|---|---|
+| Manual Test Cases | Excel | 🔜 Coming Soon |
+
+## 🛠️ Skills
+- Excel (Pivot Tables, Charts, Dashboards)
+- Data Cleaning and Analysis
+- QA Testing
+
+## 📫 Contact
+- [LinkedIn](https://www.linkedin.com/in/odrogovoz)

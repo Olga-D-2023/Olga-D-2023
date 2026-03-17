@@ -5,7 +5,7 @@ Aspiring Data Analyst | QA Engineer
 ## 📊 Data Analytics Projects
 | Project | Tools | Status |
 |---|---|---|
-| Superstore Sales Dashboard | Excel | 🔄 In Progress |
+| Superstore Sales Dashboard | Excel | ✅ Complete |
 
 ## 🧪 QA Projects
 | Project | Tools | Status |
